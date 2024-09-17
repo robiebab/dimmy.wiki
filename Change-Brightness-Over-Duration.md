@@ -1,5 +1,3 @@
-# Change Brightness Over Duration
-
 This feature allows you to smoothly adjust the brightness of one or more dimmable devices over a configurable period in Homey. The Flow Action Card can be configured to target specific devices or zones, making it ideal for gradually transitioning brightness levels in your smart lighting setup.
 
 ---
