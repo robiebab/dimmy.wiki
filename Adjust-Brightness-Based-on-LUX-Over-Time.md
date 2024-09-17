@@ -1,5 +1,3 @@
-# Adjust Brightness Based on LUX Over Time
-
 This feature allows you to adjust the brightness of one or more dimmable devices based on the ambient LUX (light) level. The brightness is dynamically set between a minimum and maximum value over a defined duration, depending on the LUX value and a user-defined threshold.
 
 ---
